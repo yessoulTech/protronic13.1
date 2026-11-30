@@ -1,0 +1,79 @@
+backend:
+  name: github
+  repo: yessoulTech/protronic13.1
+  branch: main
+
+publish_mode: editorial_workflow
+
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: "-"
+
+media_folder: public/products
+public_folder: /products
+
+collections:
+  - name: products
+    label: Produits
+    label_singular: Produit
+    folder: content/products
+    create: true
+    delete: true
+    extension: json
+    format: json
+    identifier_field: name
+    slug_collision: suffix
+    summary: "{{name}} — {{spec}} | {{price}}"
+    fields:
+      - label: Nom
+        name: name
+        widget: string
+        required: true
+      - label: Précision ou variante
+        name: spec
+        widget: string
+        required: false
+      - label: Catégorie
+        name: category
+        widget: select
+        options:
+          - Apple
+          - Samsung
+          - Outils grand public
+          - Consommables
+          - Outillage professionnel
+          - Gamer
+      - label: Prix (EUR)
+        name: price
+        widget: number
+        value_type: float
+        min: 0
+        required: false
+      - label: Description
+        name: description
+        widget: text
+        required: false
+      - label: Badge
+        name: badge
+        widget: select
+        options:
+          - Nouveau
+          - Vedette
+        required: false
+      - label: Ordre d'affichage
+        name: order
+        widget: number
+        value_type: int
+        min: 0
+        default: 1000
+        required: false
+      - label: Photos
+        name: images
+        widget: list
+        required: false
+        default: []
+        field:
+          label: Photo
+          name: image
+          widget: image

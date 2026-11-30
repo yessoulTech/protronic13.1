@@ -1,0 +1,557 @@
+{
+  "products": [
+    {
+      "slug": "iphone-18-pro-256-go-burgundy",
+      "category": "Apple",
+      "name": "iPhone 18 Pro",
+      "spec": "256 Go · Burgundy",
+      "price": 1400,
+      "badge": "Nouveau",
+      "order": 0,
+      "images": [
+        "/products/iphone-18-pro-256-go-burgundy.webp"
+      ]
+    },
+    {
+      "slug": "iphone-18-pro-256-go-glacier",
+      "category": "Apple",
+      "name": "iPhone 18 Pro",
+      "spec": "256 Go · Glacier",
+      "price": 1350,
+      "badge": "Nouveau",
+      "order": 1,
+      "images": [
+        "/products/iphone-18-pro-256-go-glacier.webp"
+      ]
+    },
+    {
+      "slug": "iphone-18-pro-256-go-black",
+      "category": "Apple",
+      "name": "iPhone 18 Pro",
+      "spec": "256 Go · Black",
+      "price": 1350,
+      "badge": "Nouveau",
+      "order": 2,
+      "images": [
+        "/products/iphone-18-pro-256-go-black.webp"
+      ]
+    },
+    {
+      "slug": "iphone-18-pro-max-256-go-burgundy",
+      "category": "Apple",
+      "name": "iPhone 18 Pro Max",
+      "spec": "256 Go · Burgundy",
+      "price": 1600,
+      "badge": "Vedette",
+      "order": 3
+    },
+    {
+      "slug": "iphone-18-pro-max-256-go-silver-black-glacier",
+      "category": "Apple",
+      "name": "iPhone 18 Pro Max",
+      "spec": "256 Go · Silver / Black / Glacier",
+      "price": 1500,
+      "badge": "Vedette",
+      "order": 4
+    },
+    {
+      "slug": "samsung-galaxy-a06-4g-4-128-go",
+      "category": "Samsung",
+      "name": "Samsung Galaxy A06 4G",
+      "spec": "4/128 Go",
+      "price": 157,
+      "order": 5,
+      "images": [
+        "/products/samsung-galaxy-a06-4g-4-128-go.webp"
+      ]
+    },
+    {
+      "slug": "samsung-galaxy-a06-4g-4-64-go",
+      "category": "Samsung",
+      "name": "Samsung Galaxy A06 4G",
+      "spec": "4/64 Go",
+      "price": 150,
+      "order": 6,
+      "images": [
+        "/products/samsung-galaxy-a06-4g-4-128-go.webp"
+      ]
+    },
+    {
+      "slug": "samsung-galaxy-a06-5g-4-64-go",
+      "category": "Samsung",
+      "name": "Samsung Galaxy A06 5G",
+      "spec": "4/64 Go",
+      "price": 157,
+      "order": 7,
+      "images": [
+        "/products/samsung-galaxy-a06-5g-4-64-go.webp"
+      ]
+    },
+    {
+      "slug": "samsung-galaxy-a07s-4g-4-64-go",
+      "category": "Samsung",
+      "name": "Samsung Galaxy A07s 4G",
+      "spec": "4/64 Go",
+      "price": 153,
+      "order": 8,
+      "images": [
+        "/products/samsung-galaxy-a07s-4g-4-64-go.webp"
+      ]
+    },
+    {
+      "slug": "samsung-galaxy-a08-4g-4-64-go",
+      "category": "Samsung",
+      "name": "Samsung Galaxy A08 4G",
+      "spec": "4/64 Go",
+      "price": 173,
+      "order": 9,
+      "images": [
+        "/products/samsung-galaxy-a08-4g-4-64-go.webp"
+      ]
+    },
+    {
+      "slug": "samsung-galaxy-a16-4g-4-128-go",
+      "category": "Samsung",
+      "name": "Samsung Galaxy A16 4G",
+      "spec": "4/128 Go",
+      "price": 189,
+      "order": 10,
+      "images": [
+        "/products/samsung-galaxy-a16-4g-4-128-go.webp"
+      ]
+    },
+    {
+      "slug": "samsung-galaxy-a17-4g-4-128-go",
+      "category": "Samsung",
+      "name": "Samsung Galaxy A17 4G",
+      "spec": "4/128 Go",
+      "price": 196,
+      "order": 11
+    },
+    {
+      "slug": "samsung-galaxy-a17-5g-4-128-go",
+      "category": "Samsung",
+      "name": "Samsung Galaxy A17 5G",
+      "spec": "4/128 Go",
+      "price": 213,
+      "order": 12
+    },
+    {
+      "slug": "samsung-galaxy-a18-4g-4-128-go",
+      "category": "Samsung",
+      "name": "Samsung Galaxy A18 4G",
+      "spec": "4/128 Go",
+      "price": 219,
+      "order": 13
+    },
+    {
+      "slug": "samsung-galaxy-a27-5g-6-256-go",
+      "category": "Samsung",
+      "name": "Samsung Galaxy A27 5G",
+      "spec": "6/256 Go",
+      "price": 306,
+      "badge": "Nouveau",
+      "order": 14
+    },
+    {
+      "slug": "samsung-galaxy-a36-5g-6-128-go",
+      "category": "Samsung",
+      "name": "Samsung Galaxy A36 5G",
+      "spec": "6/128 Go",
+      "price": 265,
+      "order": 15
+    },
+    {
+      "slug": "samsung-galaxy-a37-5g-6-128-go",
+      "category": "Samsung",
+      "name": "Samsung Galaxy A37 5G",
+      "spec": "6/128 Go",
+      "price": 299,
+      "badge": "Nouveau",
+      "order": 16
+    },
+    {
+      "slug": "samsung-galaxy-a57-5g-8-128-go",
+      "category": "Samsung",
+      "name": "Samsung Galaxy A57 5G",
+      "spec": "8/128 Go",
+      "price": 349,
+      "badge": "Vedette",
+      "order": 17
+    },
+    {
+      "slug": "ecouteurs-moto-bluetooth-bluetooth-5-4-kit-casque-moto-double-suppression-du-bruit",
+      "category": "Outils grand public",
+      "name": "Écouteurs Moto Bluetooth",
+      "spec": "Bluetooth 5.4 · kit casque moto · double suppression du bruit",
+      "price": 50,
+      "order": 18,
+      "images": [
+        "/products/ecouteurs-moto-bluetooth-bluetooth-5-4-kit-casque-moto-double-suppression-du-bruit.webp"
+      ]
+    },
+    {
+      "slug": "apple-magic-mouse-bluetooth",
+      "category": "Outils grand public",
+      "name": "Apple Magic Mouse Bluetooth",
+      "price": 109,
+      "order": 19
+    },
+    {
+      "slug": "vention-transmetteur",
+      "category": "Outils grand public",
+      "name": "VENTION Transmetteur",
+      "price": 94.99,
+      "order": 20
+    },
+    {
+      "slug": "belkin-hub-usb-c-universal",
+      "category": "Outils grand public",
+      "name": "BELKIN Hub USB-C Universal",
+      "price": 139,
+      "order": 21
+    },
+    {
+      "slug": "varta-powerbank-wireless",
+      "category": "Outils grand public",
+      "name": "VARTA PowerBank Wireless",
+      "price": 69,
+      "order": 22
+    },
+    {
+      "slug": "devia-earbass-pro2-em03",
+      "category": "Outils grand public",
+      "name": "DEVIA EarBass Pro2 EM03",
+      "price": 69,
+      "order": 23
+    },
+    {
+      "slug": "jbl-flip-7-enceinte-bluetooth",
+      "category": "Outils grand public",
+      "name": "JBL Flip 7 Enceinte Bluetooth",
+      "price": 129,
+      "order": 24
+    },
+    {
+      "slug": "kingston-so-dimm-8-go",
+      "category": "Outils grand public",
+      "name": "KINGSTON SO-DIMM",
+      "spec": "8 Go",
+      "price": 129,
+      "order": 25
+    },
+    {
+      "slug": "pny-performance-dimm",
+      "category": "Outils grand public",
+      "name": "PNY Performance DIMM",
+      "price": 169,
+      "order": 26
+    },
+    {
+      "slug": "pny-ssd-m-2-nvme-cs2230",
+      "category": "Outils grand public",
+      "name": "PNY SSD M.2 NVMe CS2230",
+      "price": 129,
+      "order": 27
+    },
+    {
+      "slug": "pny-ssd-m-2-nvme-cs1030",
+      "category": "Outils grand public",
+      "name": "PNY SSD M.2 NVMe CS1030",
+      "price": 199,
+      "order": 28
+    },
+    {
+      "slug": "tresse-a-dessouder-mechanic",
+      "category": "Consommables",
+      "name": "Tresse à dessouder Mechanic",
+      "price": 9.99,
+      "order": 29
+    },
+    {
+      "slug": "pate-de-reparation-g100-20-g",
+      "category": "Consommables",
+      "name": "Pâte de réparation G100",
+      "spec": "20 g",
+      "price": 12.99,
+      "order": 30
+    },
+    {
+      "slug": "flux-en-seringue-pour-soudure",
+      "category": "Consommables",
+      "name": "Flux en seringue pour soudure",
+      "price": 16.99,
+      "order": 31
+    },
+    {
+      "slug": "pate-a-souder-217-c-50-g",
+      "category": "Consommables",
+      "name": "Pâte à souder 217 °C",
+      "spec": "50 g",
+      "price": 19.99,
+      "order": 32
+    },
+    {
+      "slug": "pate-a-souder-183-c-50-g",
+      "category": "Consommables",
+      "name": "Pâte à souder 183 °C",
+      "spec": "50 g",
+      "price": 19.99,
+      "order": 33
+    },
+    {
+      "slug": "pate-isolante-rapide-mechanic-3s",
+      "category": "Consommables",
+      "name": "Pâte isolante rapide Mechanic 3S",
+      "price": 14.99,
+      "order": 34
+    },
+    {
+      "slug": "pate-a-souder-138-c-50-g",
+      "category": "Consommables",
+      "name": "Pâte à souder 138 °C",
+      "spec": "50 g",
+      "price": 23.99,
+      "order": 35
+    },
+    {
+      "slug": "colle-super-x-60-ml",
+      "category": "Consommables",
+      "name": "Colle Super X",
+      "spec": "60 ml",
+      "price": 14.99,
+      "order": 36
+    },
+    {
+      "slug": "kit-tournevis-de-precision-multifonction-180-en-1",
+      "category": "Outillage professionnel",
+      "name": "Kit tournevis de précision multifonction",
+      "spec": "180 en 1",
+      "price": 40,
+      "badge": "Nouveau",
+      "description": "Plus de 180 embouts de précision magnétiques en acier S2 haute résistance, dans un coffret compact et robuste. Idéal pour smartphones, ordinateurs, consoles, drones et électronique. Quantité limitée.",
+      "order": 37,
+      "images": [
+        "/products/kit-tournevis-de-precision-multifonction-180-en-1.webp",
+        "/products/kit-tournevis-de-precision-multifonction-180-en-1_2.webp"
+      ]
+    },
+    {
+      "slug": "tapis-de-travail-isolant-et-thermique",
+      "category": "Outillage professionnel",
+      "name": "Tapis de travail isolant et thermique",
+      "price": 29.99,
+      "order": 38
+    },
+    {
+      "slug": "rf4-rf-2003m-source-stabilisee-de-courant",
+      "category": "Outillage professionnel",
+      "name": "RF4 RF-2003M Source stabilisée de courant",
+      "price": 99,
+      "order": 39
+    },
+    {
+      "slug": "rf4-outil-de-separation-d-ecran",
+      "category": "Outillage professionnel",
+      "name": "RF4 Outil de séparation d'écran",
+      "price": 49,
+      "order": 40
+    },
+    {
+      "slug": "best-bst-8921-kit-d-outils-38-en-1",
+      "category": "Outillage professionnel",
+      "name": "BEST BST-8921 Kit d'outils 38 en 1",
+      "price": 24.99,
+      "order": 41
+    },
+    {
+      "slug": "jakemy-jm-8189a-kit-d-outils",
+      "category": "Outillage professionnel",
+      "name": "JAKEMY JM-8189A Kit d'outils",
+      "price": 19.99,
+      "order": 42
+    },
+    {
+      "slug": "jakemy-jm-8177-kit-tournevis",
+      "category": "Outillage professionnel",
+      "name": "JAKEMY JM-8177 Kit tournevis",
+      "price": 34.99,
+      "order": 43
+    },
+    {
+      "slug": "best-nettoyeur-a-ultrasons",
+      "category": "Outillage professionnel",
+      "name": "BEST Nettoyeur à ultrasons",
+      "price": 69,
+      "order": 44
+    },
+    {
+      "slug": "aixun-h314-station-a-air-chaud-intelligente",
+      "category": "Outillage professionnel",
+      "name": "AiXun H314 Station à air chaud intelligente",
+      "price": 359,
+      "order": 45
+    },
+    {
+      "slug": "sugon-t3602-station-de-micro-soudure",
+      "category": "Outillage professionnel",
+      "name": "SUGON T3602 Station de micro-soudure",
+      "price": 329,
+      "order": 46
+    },
+    {
+      "slug": "mechanic-station-de-micro-soudure",
+      "category": "Outillage professionnel",
+      "name": "MECHANIC Station de micro-soudure",
+      "price": 129,
+      "order": 47
+    },
+    {
+      "slug": "mechanic-station-de-micro-soudure-2",
+      "category": "Outillage professionnel",
+      "name": "MECHANIC Station de micro-soudure",
+      "price": 209,
+      "order": 48
+    },
+    {
+      "slug": "mechanic-microscope-stereo-trinoculaire",
+      "category": "Outillage professionnel",
+      "name": "MECHANIC Microscope stéréo trinoculaire",
+      "price": 399,
+      "order": 49
+    },
+    {
+      "slug": "mechanic-microscope-trinoculaire",
+      "category": "Outillage professionnel",
+      "name": "MECHANIC Microscope trinoculaire",
+      "price": 579,
+      "order": 50
+    },
+    {
+      "slug": "quick-station-a-air-chaud",
+      "category": "Outillage professionnel",
+      "name": "QUICK Station à air chaud",
+      "price": 399,
+      "order": 51
+    },
+    {
+      "slug": "station-a-air-chaud",
+      "category": "Outillage professionnel",
+      "name": "Station à air chaud",
+      "price": 200,
+      "order": 52
+    },
+    {
+      "slug": "station-a-air-chaud-air",
+      "category": "Outillage professionnel",
+      "name": "Station à air chaud AIR",
+      "price": null,
+      "order": 53
+    },
+    {
+      "slug": "multimetre-numerique-mechanic",
+      "category": "Outillage professionnel",
+      "name": "Multimètre numérique Mechanic",
+      "price": 69,
+      "order": 54
+    },
+    {
+      "slug": "multimetre-digital-de-poche",
+      "category": "Outillage professionnel",
+      "name": "Multimètre digital de poche",
+      "price": 39,
+      "order": 55
+    },
+    {
+      "slug": "tournevis-serie-mortar",
+      "category": "Outillage professionnel",
+      "name": "Tournevis série MORTAR",
+      "price": 49,
+      "order": 56
+    },
+    {
+      "slug": "kit-de-5-tournevis-de-precision",
+      "category": "Outillage professionnel",
+      "name": "Kit de 5 tournevis de précision",
+      "price": 69,
+      "order": 57
+    },
+    {
+      "slug": "best-9933a-tournevis-electrique",
+      "category": "Outillage professionnel",
+      "name": "BEST 9933A Tournevis électrique",
+      "price": 45.99,
+      "order": 58
+    },
+    {
+      "slug": "tournevis-electrique",
+      "category": "Outillage professionnel",
+      "name": "Tournevis électrique",
+      "price": 50,
+      "order": 59
+    },
+    {
+      "slug": "sony-playstation-5-manette",
+      "category": "Gamer",
+      "name": "Sony PlayStation 5 Manette",
+      "price": 99,
+      "order": 60
+    },
+    {
+      "slug": "sony-playstation-5-manette-2",
+      "category": "Gamer",
+      "name": "Sony PlayStation 5 Manette",
+      "price": 89,
+      "order": 61
+    },
+    {
+      "slug": "dobe-ventilateur-de-refroidissement",
+      "category": "Gamer",
+      "name": "DOBE Ventilateur de refroidissement",
+      "price": 39,
+      "order": 62
+    },
+    {
+      "slug": "dobe-station-de-chargement",
+      "category": "Gamer",
+      "name": "DOBE Station de chargement",
+      "price": 29.99,
+      "order": 63
+    },
+    {
+      "slug": "display-one-piece-the-timeless",
+      "category": "Gamer",
+      "name": "Display One Piece The Timeless",
+      "price": null,
+      "order": 64
+    },
+    {
+      "slug": "display-one-piece-card-game",
+      "category": "Gamer",
+      "name": "Display One Piece Card Game",
+      "price": null,
+      "order": 65
+    },
+    {
+      "slug": "display-pokemon-nihil-zero",
+      "category": "Gamer",
+      "name": "Display Pokémon Nihil Zero",
+      "price": 149,
+      "order": 66
+    },
+    {
+      "slug": "display-pokemon-night",
+      "category": "Gamer",
+      "name": "Display Pokémon Night",
+      "price": 199,
+      "order": 67
+    },
+    {
+      "slug": "start-deck-pokemon-100",
+      "category": "Gamer",
+      "name": "Start Deck Pokémon 100",
+      "price": 99,
+      "order": 68
+    }
+  ]
+}

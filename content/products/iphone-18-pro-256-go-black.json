@@ -1,0 +1,11 @@
+{
+  "category": "Apple",
+  "name": "iPhone 18 Pro",
+  "spec": "256 Go · Black",
+  "price": 1350,
+  "badge": "Nouveau",
+  "order": 2,
+  "images": [
+    "/products/iphone-18-pro-256-go-black.webp"
+  ]
+}

@@ -1,9 +1,9 @@
 # Photos produits
 
-Pour chaque produit : déposez la photo dans `public/products/` avec **exactement** le nom de la colonne « Fichier » (extension .webp, .jpg ou .png), puis lancez `npm run photos`.
+Dans le Store, les photos se gèrent dans l’administration. Pour les ajouter directement au dépôt, placez-les dans `public/products/` avec le nom indiqué ci-dessous, puis lancez `npm run photos`. `npm run photos:check` effectue les mêmes validations sans écrire de fichiers générés.
 Format conseillé : carré 900 × 900 px, produit centré, fond blanc.
 
-**10 / 69 photos trouvées.**
+**11 / 69 produits avec photo.**
 
 ## Apple
 
@@ -20,7 +20,7 @@ Format conseillé : carré 900 × 900 px, produit centré, fond blanc.
 | | Produit | Fichier |
 |---|---|---|
 | ✅ | Samsung Galaxy A06 4G — 4/128 Go | `samsung-galaxy-a06-4g-4-128-go.webp` |
-| ⬜ | Samsung Galaxy A06 4G — 4/64 Go | `samsung-galaxy-a06-4g-4-64-go.webp` |
+| ✅ | Samsung Galaxy A06 4G — 4/64 Go | `samsung-galaxy-a06-4g-4-64-go.webp` |
 | ✅ | Samsung Galaxy A06 5G — 4/64 Go | `samsung-galaxy-a06-5g-4-64-go.webp` |
 | ✅ | Samsung Galaxy A07s 4G — 4/64 Go | `samsung-galaxy-a07s-4g-4-64-go.webp` |
 | ✅ | Samsung Galaxy A08 4G — 4/64 Go | `samsung-galaxy-a08-4g-4-64-go.webp` |
