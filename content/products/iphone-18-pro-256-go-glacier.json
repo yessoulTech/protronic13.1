@@ -1,0 +1,11 @@
+{
+  "category": "Apple",
+  "name": "iPhone 18 Pro",
+  "spec": "256 Go · Glacier",
+  "price": 1350,
+  "badge": "Nouveau",
+  "order": 1,
+  "images": [
+    "/products/iphone-18-pro-256-go-glacier.webp"
+  ]
+}

@@ -1,0 +1,18 @@
+Decap CMS 3.18.0
+
+Source repository: https://github.com/decaporg/decap-cms
+Official npm package: https://registry.npmjs.org/decap-cms/-/decap-cms-3.18.0.tgz
+Published npm integrity:
+sha512-o4dXHqaUWGrHVbx372jQozrTFPc3OyBo96fllrWr51FPD1IYKz/Y8igVWjyjAUUvVN5M8GDLRkp6HgR2J6pGPA==
+
+The package registry metadata identifies the package as MIT licensed and includes
+registry signatures and a SLSA provenance attestation for the Decap CMS GitHub
+repository. The tarball SHA-512 above was independently recalculated and matched
+the published npm integrity value before these runtime files were copied.
+
+The dist directory contains the runtime JavaScript chunks, CSS, WebAssembly files,
+and bundled third-party license notices from the published package. Source maps
+were omitted because they are not required at runtime.
+
+See LICENSE for the Decap CMS MIT license. The *.LICENSE.txt files in dist contain
+the bundled third-party license notices.

@@ -1,10 +1,11 @@
 import { notFound } from "next/navigation"; import Link from "next/link"; import type { Metadata } from "next";
 import { PRODUCTS, STOCK_LABEL, formatPrice } from "@/lib/products"; import { waLink } from "@/lib/config"; import ProductImage from "@/components/ProductImage";
-type Props = { params: { slug: string } };
+type Props = { params: Promise<{ slug: string }> };
 export const generateStaticParams = () => PRODUCTS.map(p => ({ slug: p.slug }));
-export function generateMetadata({ params }: Props): Metadata { const p = PRODUCTS.find(x => x.slug === params.slug); return p ? { title: `${p.name}${p.spec ? ` ${p.spec}` : ""}`, description: p.description } : {}; }
-export default function ProductPage({ params }: Props) {
-  const p = PRODUCTS.find(x => x.slug === params.slug); if (!p) notFound();
+export async function generateMetadata({ params }: Props): Promise<Metadata> { const { slug } = await params; const p = PRODUCTS.find(x => x.slug === slug); return p ? { title: `${p.name}${p.spec ? ` ${p.spec}` : ""}`, description: p.description } : {}; }
+export default async function ProductPage({ params }: Props) {
+  const { slug } = await params;
+  const p = PRODUCTS.find(x => x.slug === slug); if (!p) notFound();
   const label = `${p.name}${p.spec ? ` ${p.spec}` : ""}`;
   return <div className="container-x py-12"><Link href="/store" className="text-electric hover:underline">‹ Retour au store</Link>
     <div className="mt-8 grid gap-10 md:grid-cols-2">
